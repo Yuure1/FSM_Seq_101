@@ -1,0 +1,47 @@
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:13:07 on Mar 31,2026
+# Loading work.testbench
+# Loading work.seq_101
+add wave -position end  sim:/testbench/in
+add wave -position end  sim:/testbench/clk
+add wave -position end  sim:/testbench/rst_n
+add wave -position end  sim:/testbench/out
+add wave -position end  sim:/testbench/dut/pre
+run
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+quit -sim
+# End time: 11:21:17 on Mar 31,2026, Elapsed time: 0:08:10
+# Errors: 0, Warnings: 1
+# Compile of seq_101.v failed with 4 errors.
+# Compile of testbench.v was successful.
+# 2 compiles, 1 failed with 4 errors.
+# Compile of seq_101.v failed with 4 errors.
+# Compile of testbench.v was successful.
+# 2 compiles, 1 failed with 4 errors.
+# Compile of seq_101.v failed with 4 errors.
+# Compile of testbench.v was successful.
+# 2 compiles, 1 failed with 4 errors.
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:29:41 on Mar 31,2026
+# Loading work.testbench
+# Loading work.seq_101
+add wave -position end  sim:/testbench/in
+add wave -position end  sim:/testbench/clk
+add wave -position end  sim:/testbench/rst_n
+add wave -position end  sim:/testbench/out
+add wave -position end  sim:/testbench/state
+run
+# End time: 11:41:28 on Mar 31,2026, Elapsed time: 0:11:47
+# Errors: 0, Warnings: 6

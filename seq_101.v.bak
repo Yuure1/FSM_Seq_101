@@ -1,0 +1,17 @@
+/*
+
+======================
+     SEQUENCE 101
+======================
+Description:
+ This Moore FSM detects the non-overlapping
+ sequence 101, assuming the input stream
+ arrives LSB-First
+ 
+Design Engineer:
+ Gabriel G. Orozco
+ 
+Date:
+ 31 Mar 2026
+
+*/
