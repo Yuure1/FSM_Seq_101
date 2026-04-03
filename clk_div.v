@@ -5,8 +5,8 @@ module clk_div(clkOut, clkOut2, clkIn);
     output reg clkOut2 = 1'b0; // 2nd output for led indicator
 
     // cpld clock speed is 50Mhz
-    parameter integer ticksAtHalfSec = 25_000_000;
-    reg[24:0] tickCount = 25'b0; // log base 2 (25,000,000) = 24.58 or 25 
+    parameter integer ticksAtHalfSec = 150_000_000;
+    reg[27:0] tickCount = 28'b0; // log base 2 (150,000,000) = 27.16 or 28
 
     always @(posedge clkIn) begin
         // if tick count has reached half of the clock input ticks
@@ -14,7 +14,7 @@ module clk_div(clkOut, clkOut2, clkIn);
             clkOut <= ~clkOut;
             clkOut2 <= ~clkOut;
 
-            tickCount <= 25'b0; // clear tick count
+            tickCount <= 28'b0; // clear tick count
         end 
         else tickCount <= tickCount + 1; // increment by one
     end // always end

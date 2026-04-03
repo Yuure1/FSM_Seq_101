@@ -1,8 +1,8 @@
 <sld_project_info>
   <project>
-    <hash md5_digest_80b="2f2d8615fa468abdc454"/>
+    <hash md5_digest_80b="74a227b8828d1fb2b310"/>
   </project>
   <file_info>
-    <file device="EP4CE115F29C7" path="seq_101.sof" usercode="0xFFFFFFFF"/>
+    <file device="EPM240T100I5" path="seq_101.sof" usercode="0xFFFFFFFF"/>
   </file_info>
 </sld_project_info>
